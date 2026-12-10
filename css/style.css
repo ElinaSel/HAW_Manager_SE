@@ -1,0 +1,325 @@
+/* =========================================================
+   Eigenes Design für Bootstrap (wird NACH bootstrap.min.css geladen)
+   ========================================================= */
+
+/* Eigene Farben: Bootstrap-Variablen überschreiben */
+:root {
+    --bs-body-bg: #f5f3ee;
+    --bs-body-color: #30382f;
+    --bs-body-font-family: Arial, sans-serif;
+    --bs-link-color: #425d38;
+    --bs-link-hover-color: #2f4428;
+    --bs-link-color-rgb: 66, 93, 56;
+    --bs-link-hover-color-rgb: 47, 68, 40;
+    --bs-border-color: #dedfd6;
+    --bs-border-radius: 8px;
+}
+
+/* Kopfzeile und Menü */
+.kopfzeile .py-3 {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+.kopfzeile nav {
+    padding-bottom: 20px !important;
+}
+
+.kopfzeile {
+    background: #fff;
+    border-bottom: 1px solid #dedfd6;
+}
+
+.logo {
+    color: #435b3c;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.untertitel,
+footer,
+.klein,
+.leer {
+    color: #60695b;
+    font-size: 14px;
+}
+
+nav {
+    gap: 22px;
+}
+
+nav a {
+    color: #434d3e;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    min-height: 75vh;
+    padding-top: 30px;
+}
+
+footer {
+    text-align: center;
+    border-top: 1px solid #dedfd6;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+/* Überschriften und Text */
+h1 { font-size: 29px; font-weight: bold; margin-bottom: 8px; }
+h2 { font-size: 20px; font-weight: bold; margin-bottom: 14px; }
+h3 { font-size: 17px; font-weight: bold; margin: 10px 0; }
+p  { margin: 10px 0 18px; }
+
+/* Eigene Bootstrap-Komponente: Karte */
+.card {
+    display: block;
+    padding: 22px;
+    border-color: #dedfd6;
+    background: #fff;
+}
+
+/* Eigene Bootstrap-Komponente: Buttons in Grün */
+.btn {
+    --bs-btn-padding-x: 15px;
+    --bs-btn-padding-y: 9px;
+    --bs-btn-border-radius: 5px;
+}
+
+.btn-sm {
+    --bs-btn-padding-x: 9px;
+    --bs-btn-padding-y: 5px;
+    --bs-btn-font-size: 13px;
+}
+
+.btn-primary {
+    --bs-btn-bg: #526b47;
+    --bs-btn-border-color: #526b47;
+    --bs-btn-hover-bg: #3f5536;
+    --bs-btn-hover-border-color: #3f5536;
+    --bs-btn-active-bg: #3f5536;
+    --bs-btn-active-border-color: #3f5536;
+}
+
+/* Neue Button-Art für "Löschen" */
+.btn-gefahr {
+    --bs-btn-bg: #fff;
+    --bs-btn-color: #8c3e34;
+    --bs-btn-border-color: #b16b60;
+    --bs-btn-hover-bg: #f8ece9;
+    --bs-btn-hover-color: #8c3e34;
+    --bs-btn-hover-border-color: #b16b60;
+}
+
+/* Formulare */
+.form-control,
+.form-select {
+    padding: 10px;
+    margin-bottom: 18px;
+    border-color: #bfc6b8;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #849777;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(82, 107, 71, 0.25);
+}
+
+.form-control-color {
+    width: 70px;
+    height: 42px;
+    padding: 4px;
+}
+
+.form-check-input {
+    margin: 0;
+    border-color: #8a9482;
+}
+
+.form-check-input:checked {
+    background-color: #526b47;
+    border-color: #526b47;
+}
+
+form > a {
+    margin-left: 10px;
+}
+
+/* Meldungen */
+.alert {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+}
+
+.alert-success { background: #e4eddd; color: #30382f; }
+.alert-danger  { background: #f9e8e4; color: #812c24; }
+
+/* Breite der Formulare */
+.anmeldung {
+    max-width: 440px;
+    margin: 25px auto;
+}
+
+.formular {
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Filterleiste */
+.filter {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: end;
+}
+
+.filter > div {
+    flex: 1;
+    min-width: 160px;
+}
+
+.filter .form-control,
+.filter .form-select,
+.filter > a {
+    margin: 0;
+}
+
+.filter > a {
+    padding: 9px 0;
+}
+
+/* Wochenplan */
+.wochenwahl {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.tag {
+    background: #eeeee6;
+    padding: 12px;
+    border-radius: 8px;
+    height: 100%;
+}
+
+.tag > h2 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    padding: 2px 3px 12px;
+    margin: 0;
+}
+
+.tag > h2 span {
+    font-weight: normal;
+}
+
+.heute {
+    outline: 2px solid #849777;
+}
+
+.leer {
+    padding: 12px 3px;
+}
+
+/* Aufgaben-Karte */
+.aufgabe {
+    border-left: 4px solid #6b7f62;
+    margin-bottom: 12px;
+    padding: 16px;
+    overflow-wrap: anywhere;
+}
+
+.aufgabe h3 { font-size: 19px; }
+.tag .aufgabe h3 { font-size: 17px; }
+.aufgabe p { margin: 8px 0; }
+
+.fach {
+    font-size: 13px;
+    font-weight: bold;
+    color: #53614d;
+}
+
+.notiz {
+    white-space: pre-wrap;
+}
+
+.card.erledigt {
+    background: #f2f7ed;
+}
+
+.erledigt h3 {
+    text-decoration: line-through;
+    color: #60695b;
+}
+
+.status,
+.links {
+    font-size: 14px;
+    color: #425d38;
+}
+
+.warnung,
+.loeschen {
+    color: #9a332b;
+}
+
+.statusformular {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Fächer und Kategorien */
+.eintrag {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #e5e5dd;
+}
+
+.eintrag strong {
+    flex: 1;
+}
+
+.farbpunkt {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+}
+
+/* Handy: Untertitel unter das Logo */
+@media (max-width: 550px) {
+    .kopfzeile .py-3 {
+        display: block !important;
+    }
+
+    .untertitel {
+        display: block;
+    }
+}

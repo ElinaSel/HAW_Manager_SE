@@ -1,0 +1,14 @@
+# Betriebssystem- und Editor-Dateien
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Lokale Einstellungen und Logs
+*.log
+.env
+config.local.php
+
+# Temporäre Dateien
+*.tmp
+*.bak
