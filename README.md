@@ -31,7 +31,7 @@ Die Zugangsdaten zur Datenbank stehen in `includes/db.php` (Standard: Benutzer `
 |-------------|-----------|
 | Nutzen-Definition mit überprüfbaren Zielen | [dokumente/1_Nutzen.md](dokumente/1_Nutzen.md) |
 | UML Use-Case-Diagramm (funktionale Pages hellgrün) | [dokumente/2_Use-Case-Diagramm.png](dokumente/2_Use-Case-Diagramm.png) |
-| ER-Diagramm, Datenbank mit 5 Tabellen | [dokumente/3_ER-Diagramm.png](dokumente/3_ER-Diagramm.png), [datenbank/haw_manager.sql](datenbank/haw_manager.sql) |
+| ER-Diagramm, Datenbank mit 5 Tabellen | [dokumente/ER_Diagramm.png](dokumente/ER_Diagramm.png), [datenbank/haw_manager.sql](datenbank/haw_manager.sql) |
 | Bootstrap mit eigenen Farben/Komponenten | `css/style.css` (eigene Farben, `.btn-primary` in Grün, neue `.btn-gefahr`, eigene Karten) |
 | **SELECT** | alle Listen, z. B. `aufgaben.php`, `index.php` |
 | **INSERT** | `aufgabe.php` (neue Aufgabe), `faecher.php`, `kategorien.php`, `regist.php` |
@@ -53,7 +53,7 @@ Die Zugangsdaten zur Datenbank stehen in `includes/db.php` (Standard: Benutzer `
 | `prioritaeten` | Niedrig, Normal, Hoch | – |
 | `aufgaben` | Titel, Beschreibung, Abgabedatum, erledigt, gelöscht | `benutzer_id`, `fach_id`, `kategorie_id`, `prioritaet_id` |
 
-![ER-Diagramm](dokumente/3_ER-Diagramm.png)
+![ER-Diagramm](dokumente/ER_Diagramm.png)
 
 ## Dateien
 
